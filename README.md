@@ -1,59 +1,42 @@
-## Easy Power
+# Easy Power
 
-Easy Power is a lightweight Factorio mod that adds the **Arc Reactor**, a low-cost craftable power source that provides configurable, fuel-free electricity for your factory.
+Easy Power is a lightweight Factorio 2.1 mod that adds the **Arc Reactor**, a craftable, fuel-free power source for sandbox, creative, testing, and megabase building.
 
-Designed for creative play, testing environments, sandbox worlds, and megabase construction, the Arc Reactor allows you to focus on building and optimizing your factory without the complexity of traditional power generation setups.
+## Features
 
-The power output of each Arc Reactor can be adjusted through the mod settings, giving players complete control over how much energy it contributes to their electrical network.
+- Craft an Arc Reactor from 10 iron plates, 10 copper plates, and 5 electronic circuits.
+- Place the Arc Reactor on an electrical network to generate electricity continuously.
+- Configure each reactor's maximum output from **1 MW to 10,000 MW (10 GW)** in startup settings (default: **100 MW**).
+- Enable or disable Arc Reactor crafting through a startup setting (enabled by default). Existing placed reactors are not removed by disabling crafting.
+- English plus 12 additional locales: German, French, Spanish (Spain), Portuguese (Brazil), Russian, Ukrainian, Polish, Italian, Japanese, Korean, Simplified Chinese, and Traditional Chinese.
 
-### Features
+## Installation
 
-- Adds a cheap, craftable Arc Reactor
-- Generates power without fuel or maintenance
-- Configurable power output through startup settings
-- Ideal for creative mode, sandbox worlds, and testing
-- Integrates seamlessly with existing electrical networks
-- Lightweight and performance-friendly
+Download the mod from the Factorio mod portal when the 2.1 release is published, or place the repository contents in your Factorio `mods/easy-power` directory. Restart or reload mods after changing startup settings.
 
-### Configuration
+## Configuration
 
-Easy Power includes a startup setting that allows players and server administrators to define the maximum power output of each Arc Reactor.
+Open **Settings → Mod settings → Startup**:
 
-Example configurations:
+| Setting | Default | Description |
+| --- | --- | --- |
+| **Enable Arc Reactor crafting** | On | Toggles whether the Arc Reactor recipe can be crafted. |
+| **Arc Reactor power output (MW)** | 100 | Sets maximum continuous output for each Arc Reactor (1–10,000 MW). |
 
-| Output  | Use Case                         |
-| :------ | :------------------------------- |
-| 10 MW	  | Early-game assistance            |
-| 100 MW  | Mid-to-large factory support     |
-| 1 GW    | Megabase construction            |
-| 10 GW+  | Creative mode and stress testing |
+**Note:** The setting affects all reactors equally. It is not an individual per-reactor setting. Output is fixed at prototype-load time, so changing the startup value requires a mod reload.
 
-### Intended Use Cases
+## Compatibility
 
-**Creative Building**
-Design and test factory layouts without worrying about power infrastructure.
+- **Factorio 2.1**; requires `base >= 2.1.0`.
+- Does not require Space Age.
+- Based on the vanilla electric energy interface.
+- The Arc Reactor is a separate entity and item (`arc-reactor`), not a replacement for the base game's energy interface.
+- The original startup setting key `arc-reactor` is retained for compatibility.
 
-**Blueprint Development**
-Prototype and validate production lines before deploying them in survival play.
+## Localizations
 
-**Mod Testing**
-Quickly power machines, inserters, and production chains when developing or testing other mods.
+Locale strings cover item, recipe, entity, mod metadata, and startup settings. Community proofreaders are welcome. To propose a correction, edit `locale/<language-code>/locale.cfg` and open a pull request.
 
-**Sandbox & Scenario Maps**
-Provide reliable energy for custom scenarios, tutorials, and creative worlds.
+## License
 
-### Balance
-
-Easy Power is intentionally designed as a utility and convenience mod rather than a progression-focused gameplay mod. The Arc Reactor exists to remove power generation as a bottleneck, allowing players to concentrate on automation, logistics, factory design, and experimentation.
-
-### Compatibility
-
-The Arc Reactor connects directly to Factorio's standard electrical network and is designed to work alongside most vanilla and modded content.
-
-### License
-
-See the LICENSE file included with this repository for licensing information.
-
-**Unlimited power. Unlimited possibilities.** ⚡
-
-Craft an Arc Reactor, connect it to your grid, and get back to what matters most: building bigger factories.
+See [LICENSE](LICENSE).
