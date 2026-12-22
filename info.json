@@ -1,9 +1,11 @@
 {
   "name": "easy-power",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "title": "Easy Power",
   "author": "cpt_dreamchaser",
-  "factorio_version": "2.0",
-  "dependencies": ["base >= 2.0"],
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base >= 2.1.0"
+  ],
   "description": "A configurable power source capable of producing vast amounts of electrical energy."
 }
