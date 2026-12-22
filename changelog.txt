@@ -1,12 +1,27 @@
 ---------------------------------------------------------------------------------------------------
+Version: 0.2.1
+Date: 2026-12-21
+  Features:
+    - Added a craftable and placeable Arc Reactor entity with configurable power output (1-10000 MW).
+    - Added a startup setting to set the output of all Arc Reactors.
+    - Added 12 language translations and expanded English locale coverage.
+  Changes:
+    - Updated compatibility metadata to Factorio 2.1.
+    - Simplified the Arc Reactor recipe to require only 1 Iron Plate.
+    - Reduced crafting time from 1 second to 0.5 seconds.
+    - Preserved original arc-reactor setting key and made it control crafting.
+    - Updated documentation to reflect actual settings and behavior.
+
+---------------------------------------------------------------------------------------------------
 Version: 0.2.0
 Date: 2026-06-23
-  Info
-    - Changed item name to Arc Reactor
-    - Changed recipe items: 10x Iron Plate, 10x Copper Plate, 5x Electronic Circuit
-    - Updated localization to reflect new item name
+  Info:
+    - Changed item name to Arc Reactor.
+    - Changed recipe items: 10x Iron Plate, 10x Copper Plate, 5x Electronic Circuit.
+    - Updated localization to reflect new item name.
 
+---------------------------------------------------------------------------------------------------
 Version: 0.1.0
 Date: 2025-01-15
-  Info
-    - Initial release (0.1.0)
+  Info:
+    - Initial release (0.1.0).
